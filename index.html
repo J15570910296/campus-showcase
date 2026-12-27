@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - 校园风采 | 青禾实验学校</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <img class="logo" src="images/logo.png" alt="青禾实验学校校徽">
+      <div>
+        <div class="site-title">青禾实验学校</div>
+        <div class="site-subtitle">笃学尚行，向阳生长 · 校园风采展示</div>
+      </div>
+    </div>
+  </header>
+  <nav class="main-nav">
+    <div class="container">
+      <ul class="nav-list">
+        <li><a href="index.html" class="active">首页</a></li>
+        <li><a href="about.html">学校概况</a></li>
+        <li><a href="activity.html">校园活动</a></li>
+        <li><a href="contact.html">联系我们</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main>
+    <div class="container">
+      <section class="banner" id="banner" aria-label="校园风光轮播">
+        <div class="slide active">
+          <img src="images/banner1.jpg" alt="青禾楼与晨光中的校园主景">
+        </div>
+        <div class="slide">
+          <img src="images/banner2.jpg" alt="青禾图书馆与绿树成荫的林荫道">
+        </div>
+        <div class="slide">
+          <img src="images/banner3.jpg" alt="标准田径场与彩旗飘扬的运动校园">
+        </div>
+        <div class="banner-caption">
+          <h1 id="bannerTitle">笃学尚行，向阳生长</h1>
+          <p id="bannerSubtitle">在舒展的校园里，遇见更好的自己</p>
+        </div>
+        <button class="arrow prev" id="prevBtn" type="button" aria-label="上一张">‹</button>
+        <button class="arrow next" id="nextBtn" type="button" aria-label="下一张">›</button>
+        <div class="dots">
+          <button class="dot active" type="button" data-index="0" aria-label="第1张"></button>
+          <button class="dot" type="button" data-index="1" aria-label="第2张"></button>
+          <button class="dot" type="button" data-index="2" aria-label="第3张"></button>
+        </div>
+      </section>
+      <section class="section">
+        <h2 class="section-title">校园简介</h2>
+        <div class="intro-grid">
+          <img src="images/campus.jpg" alt="青禾实验学校教学楼、林荫道与花坛全景">
+          <div class="text-column">
+            <p>青禾实验学校创办于 2008 年，是一所以“笃学尚行，向阳生长”为校训的十二年一贯制学校。校园占地约 120 亩，教学楼、图书馆、实验中心与标准运动场错落有致，绿树成荫，环境清幽。</p>
+            <p>学校坚持“以学生发展为中心”的办学理念，注重品德修养、学业基础与实践能力的共同提升，为在校学生提供开放、包容而富有活力的成长空间，也让家长能够安心陪伴孩子走过每一段重要旅程。</p>
+            <p>近年来，学校在课程建设、社团活动与家校共育方面持续探索，逐步形成了书香校园、科技校园与阳光体育三大特色，成为师生共同成长的温暖家园。</p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <h2 class="section-title">校园亮点</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>书香校园</h3>
+            <p>图书馆藏书丰富，读书节、经典诵读与班级书架贯穿全年，让阅读成为每个孩子的习惯。</p>
+          </article>
+          <article class="card">
+            <h3>科技与艺术</h3>
+            <p>创客空间、科技节与年度文艺汇演搭建展示舞台，鼓励好奇心与创造力自由生长。</p>
+          </article>
+          <article class="card">
+            <h3>阳光体育</h3>
+            <p>标准田径场、球类场馆与春季运动会，让每天锻炼一小时成为校园里最活跃的风景。</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>青禾实验学校 · 校园风采展示网站</p>
+      <p>版权所有 © 2026 青禾实验学校</p>
+    </div>
+  </footer>
+  <button class="back-top" id="topBtn" type="button" aria-label="返回顶部">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
